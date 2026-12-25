@@ -118,7 +118,7 @@
                 </th>
               </tr>
             </thead>
-            <tr ng-repeat="row in queryResult | orderBy:predicate:reverse">
+            <tr ng-repeat="row in queryResult">
               <td>{{ $index + 1 }}</td>
               <td ng-repeat="key in columns">
                 {{row[key]}}
