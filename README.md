@@ -45,3 +45,14 @@ This is a simple web app running on angular 1 and bootstrap
    ```
    http://localhost:8000/lib/tests/jsTestRunner.html
    ```
+
+Automated unit tests run in GitHub Actions for every pull request. To run them locally, install the test dependencies and Chromium once, then run:
+   ```
+   npm ci
+   npx playwright install chromium
+   npm test
+   ```
+Run one spec by passing a Jasmine filter:
+   ```
+   npm test -- --spec jsonSqlLib
+   ```

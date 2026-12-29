@@ -1,0 +1,11 @@
+{
+  "name": "jsonsqlonline",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "node scripts/run-unit-tests.js"
+  },
+  "devDependencies": {
+    "playwright": "1.66.1"
+  }
+}
