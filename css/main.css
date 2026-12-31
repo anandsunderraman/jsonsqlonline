@@ -16,6 +16,25 @@
 .txt-area {
 	width: 100%;
 }
+.where-examples {
+	margin-top: 8px;
+	overflow-wrap: anywhere;
+}
+.where-examples summary {
+	display: list-item;
+	cursor: pointer;
+	color: #337ab7;
+}
+.where-examples p {
+	margin: 6px 0;
+}
+.where-examples .btn {
+	margin: 0 4px 4px 0;
+	white-space: normal;
+	text-align: left;
+	font-family: monospace;
+	max-width: 100%;
+}
 /*for fixed top*/
 body { 
 	padding-top: 70px; 
