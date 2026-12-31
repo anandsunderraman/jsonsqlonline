@@ -1,0 +1,36 @@
+name: Software factory request
+description: Submit a detailed issue that can be handled by the software factory.
+body:
+  - type: textarea
+    id: problem-description
+    attributes:
+      label: Problem description
+      description: Explain the problem or requested change.
+      placeholder: Describe what needs to change and why.
+    validations:
+      required: true
+  - type: textarea
+    id: expected-behavior
+    attributes:
+      label: Expected behavior
+      description: Describe the intended outcome.
+      placeholder: State what should happen when this is implemented.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance-criteria
+    attributes:
+      label: Acceptance criteria
+      description: List observable conditions that demonstrate completion.
+      placeholder: |
+        - [ ] ...
+    validations:
+      required: true
+  - type: textarea
+    id: relevant-context
+    attributes:
+      label: Relevant context
+      description: Add related files, constraints, or say "None".
+      placeholder: List relevant files or constraints, or enter None.
+    validations:
+      required: true

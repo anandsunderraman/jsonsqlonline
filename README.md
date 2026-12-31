@@ -27,7 +27,7 @@ TODO:
 
 * Report issues on github
 * Autocomplete using JSON schema
-* Github actions
+* Add further GitHub Actions quality gates
 
 
 ## Contribution Guide
@@ -56,3 +56,23 @@ Run one spec by passing a Jasmine filter:
    ```
    npm test -- --spec jsonSqlLib
    ```
+
+## Software factory (local CLI)
+
+The software factory is started manually from the repository, not by a GitHub Actions issue event. It requires `gh`, Git, Node.js/npm, Copilot CLI, issue write access, and push access; authenticate with `gh` and `copilot login` before running it. The `software-factory` label must exist in the repository. Only `anandsunderraman` should apply it; GitHub cannot restrict assignment of one label to a single account, so the script removes unauthorized assignments when it scans those issues.
+
+Use the issue form to provide a problem description, expected behavior, acceptance criteria, and relevant context. The script processes one open issue per run and rechecks authorization and completeness before invoking Copilot:
+
+```sh
+npm run software-factory -- --issue 123
+# Or interactively choose one ready issue:
+npm run software-factory
+```
+
+Copilot runs interactively in an isolated worktree on `software-factory/issue-<number>` (for example, `software-factory/issue-123`). Review tool requests and type `/exit` when the implementation is ready for validation. The wrapper runs `npm test`, commits and pushes the branch, opens a pull request, and posts Copilot usage metrics and the outcome to the issue. It never merges automatically. Failed Copilot, test, or publication runs keep their worktree for inspection. See [`software-factory.md`](software-factory.md) for the factory's durable process instructions.
+
+Run the local factory-script tests with:
+
+```sh
+npm run test:software-factory
+```
