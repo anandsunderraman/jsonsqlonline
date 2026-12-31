@@ -43,7 +43,7 @@ The runner serves the repository locally and exits unsuccessfully if Jasmine rep
 - `lib/controllers.js` contains controllers, directives, and the `appContext` singleton that shares the parsed JSON database and generated schema between views.
 - `partials/` contains route templates. The create view parses input and initializes context; the query view presents the JSON tree, query form, results, and exports.
 - `lib/jsonsql.js` contains the UI-independent query engine and `jsonUtils` helpers. `jsonsql` resolves dot-separated paths, validates columns, applies WHERE functions, and returns result rows as an array.
-- `lib/sampleJSON.js` supplies the example document used by the create and docs views.
+- `twitter_status.json` supplies the example document loaded by the create and docs views.
 - `lib/tests/jsTestRunner.html` and `lib/tests/spec/` contain browser-run Jasmine specs.
 
 The app runs entirely in the browser. JSON is held in `appContext`; there is no backend or persistence layer.

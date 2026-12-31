@@ -1,0 +1,533 @@
+{
+  "statuses": [
+    {
+      "created_at": "2026-01-01T10:00:00Z",
+      "id": 1001,
+      "text": "Sample status 1 about JSON queries.",
+      "lang": "en",
+      "user": {
+        "id": 501,
+        "name": "Sample User",
+        "screen_name": "sample_user",
+        "followers_count": 150
+      },
+      "entities": {
+        "hashtags": [
+          {
+            "text": "JSON"
+          }
+        ]
+      },
+      "retweet_count": 2,
+      "favorite_count": 5
+    },
+    {
+      "created_at": "2026-01-02T10:00:00Z",
+      "id": 1002,
+      "text": "Sample status 2 about SQL queries.",
+      "lang": "en",
+      "user": {
+        "id": 502,
+        "name": "Sample User",
+        "screen_name": "sample_user",
+        "followers_count": 151
+      },
+      "entities": {
+        "hashtags": [
+          {
+            "text": "SQL"
+          }
+        ]
+      },
+      "retweet_count": 3,
+      "favorite_count": 6
+    },
+    {
+      "created_at": "2026-01-03T10:00:00Z",
+      "id": 1003,
+      "text": "Sample status 3 about JSON queries.",
+      "lang": "en",
+      "user": {
+        "id": 503,
+        "name": "Sample User",
+        "screen_name": "sample_user",
+        "followers_count": 152
+      },
+      "entities": {
+        "hashtags": [
+          {
+            "text": "JSON"
+          }
+        ]
+      },
+      "retweet_count": 4,
+      "favorite_count": 7
+    },
+    {
+      "created_at": "2026-01-04T10:00:00Z",
+      "id": 1004,
+      "text": "Sample status 4 about SQL queries.",
+      "lang": "en",
+      "user": {
+        "id": 504,
+        "name": "Sample User",
+        "screen_name": "sample_user",
+        "followers_count": 153
+      },
+      "entities": {
+        "hashtags": [
+          {
+            "text": "SQL"
+          }
+        ]
+      },
+      "retweet_count": 5,
+      "favorite_count": 8
+    },
+    {
+      "created_at": "2026-01-05T10:00:00Z",
+      "id": 1005,
+      "text": "Sample status 5 about JSON queries.",
+      "lang": "en",
+      "user": {
+        "id": 505,
+        "name": "Sample User",
+        "screen_name": "sample_user",
+        "followers_count": 154
+      },
+      "entities": {
+        "hashtags": [
+          {
+            "text": "JSON"
+          }
+        ]
+      },
+      "retweet_count": 6,
+      "favorite_count": 9
+    },
+    {
+      "created_at": "2026-01-06T10:00:00Z",
+      "id": 1006,
+      "text": "Sample status 6 about SQL queries.",
+      "lang": "en",
+      "user": {
+        "id": 506,
+        "name": "Sample User",
+        "screen_name": "sample_user",
+        "followers_count": 155
+      },
+      "entities": {
+        "hashtags": [
+          {
+            "text": "SQL"
+          }
+        ]
+      },
+      "retweet_count": 7,
+      "favorite_count": 10
+    },
+    {
+      "created_at": "2026-01-07T10:00:00Z",
+      "id": 1007,
+      "text": "Sample status 7 about JSON queries.",
+      "lang": "en",
+      "user": {
+        "id": 507,
+        "name": "Sample User",
+        "screen_name": "sample_user",
+        "followers_count": 156
+      },
+      "entities": {
+        "hashtags": [
+          {
+            "text": "JSON"
+          }
+        ]
+      },
+      "retweet_count": 8,
+      "favorite_count": 11
+    },
+    {
+      "created_at": "2026-01-08T10:00:00Z",
+      "id": 1008,
+      "text": "Sample status 8 about SQL queries.",
+      "lang": "en",
+      "user": {
+        "id": 508,
+        "name": "Sample User",
+        "screen_name": "sample_user",
+        "followers_count": 157
+      },
+      "entities": {
+        "hashtags": [
+          {
+            "text": "SQL"
+          }
+        ]
+      },
+      "retweet_count": 9,
+      "favorite_count": 12
+    },
+    {
+      "created_at": "2026-01-09T10:00:00Z",
+      "id": 1009,
+      "text": "Sample status 9 about JSON queries.",
+      "lang": "en",
+      "user": {
+        "id": 509,
+        "name": "Sample User",
+        "screen_name": "sample_user",
+        "followers_count": 158
+      },
+      "entities": {
+        "hashtags": [
+          {
+            "text": "JSON"
+          }
+        ]
+      },
+      "retweet_count": 10,
+      "favorite_count": 13
+    },
+    {
+      "created_at": "2026-01-10T10:00:00Z",
+      "id": 1010,
+      "text": "Sample status 10 about SQL queries.",
+      "lang": "en",
+      "user": {
+        "id": 510,
+        "name": "Sample User",
+        "screen_name": "sample_user",
+        "followers_count": 159
+      },
+      "entities": {
+        "hashtags": [
+          {
+            "text": "SQL"
+          }
+        ]
+      },
+      "retweet_count": 11,
+      "favorite_count": 14
+    },
+    {
+      "created_at": "2026-01-11T10:00:00Z",
+      "id": 1011,
+      "text": "Sample status 11 about JSON queries.",
+      "lang": "en",
+      "user": {
+        "id": 511,
+        "name": "Sample User",
+        "screen_name": "sample_user",
+        "followers_count": 160
+      },
+      "entities": {
+        "hashtags": [
+          {
+            "text": "JSON"
+          }
+        ]
+      },
+      "retweet_count": 12,
+      "favorite_count": 15
+    },
+    {
+      "created_at": "2026-01-12T10:00:00Z",
+      "id": 1012,
+      "text": "Sample status 12 about SQL queries.",
+      "lang": "en",
+      "user": {
+        "id": 512,
+        "name": "Sample User",
+        "screen_name": "sample_user",
+        "followers_count": 161
+      },
+      "entities": {
+        "hashtags": [
+          {
+            "text": "SQL"
+          }
+        ]
+      },
+      "retweet_count": 13,
+      "favorite_count": 16
+    },
+    {
+      "created_at": "2026-01-13T10:00:00Z",
+      "id": 1013,
+      "text": "Sample status 13 about JSON queries.",
+      "lang": "en",
+      "user": {
+        "id": 513,
+        "name": "Sample User",
+        "screen_name": "sample_user",
+        "followers_count": 162
+      },
+      "entities": {
+        "hashtags": [
+          {
+            "text": "JSON"
+          }
+        ]
+      },
+      "retweet_count": 14,
+      "favorite_count": 17
+    },
+    {
+      "created_at": "2026-01-14T10:00:00Z",
+      "id": 1014,
+      "text": "Sample status 14 about SQL queries.",
+      "lang": "en",
+      "user": {
+        "id": 514,
+        "name": "Sample User",
+        "screen_name": "sample_user",
+        "followers_count": 163
+      },
+      "entities": {
+        "hashtags": [
+          {
+            "text": "SQL"
+          }
+        ]
+      },
+      "retweet_count": 15,
+      "favorite_count": 18
+    },
+    {
+      "created_at": "2026-01-15T10:00:00Z",
+      "id": 1015,
+      "text": "Sample status 15 about JSON queries.",
+      "lang": "en",
+      "user": {
+        "id": 515,
+        "name": "Sample User",
+        "screen_name": "sample_user",
+        "followers_count": 164
+      },
+      "entities": {
+        "hashtags": [
+          {
+            "text": "JSON"
+          }
+        ]
+      },
+      "retweet_count": 16,
+      "favorite_count": 19
+    },
+    {
+      "created_at": "2026-01-16T10:00:00Z",
+      "id": 1016,
+      "text": "Sample status 16 about SQL queries.",
+      "lang": "en",
+      "user": {
+        "id": 516,
+        "name": "Sample User",
+        "screen_name": "sample_user",
+        "followers_count": 165
+      },
+      "entities": {
+        "hashtags": [
+          {
+            "text": "SQL"
+          }
+        ]
+      },
+      "retweet_count": 17,
+      "favorite_count": 20
+    },
+    {
+      "created_at": "2026-01-17T10:00:00Z",
+      "id": 1017,
+      "text": "Sample status 17 about JSON queries.",
+      "lang": "en",
+      "user": {
+        "id": 517,
+        "name": "Sample User",
+        "screen_name": "sample_user",
+        "followers_count": 166
+      },
+      "entities": {
+        "hashtags": [
+          {
+            "text": "JSON"
+          }
+        ]
+      },
+      "retweet_count": 18,
+      "favorite_count": 21
+    },
+    {
+      "created_at": "2026-01-18T10:00:00Z",
+      "id": 1018,
+      "text": "Sample status 18 about SQL queries.",
+      "lang": "en",
+      "user": {
+        "id": 518,
+        "name": "Sample User",
+        "screen_name": "sample_user",
+        "followers_count": 167
+      },
+      "entities": {
+        "hashtags": [
+          {
+            "text": "SQL"
+          }
+        ]
+      },
+      "retweet_count": 19,
+      "favorite_count": 22
+    },
+    {
+      "created_at": "2026-01-19T10:00:00Z",
+      "id": 1019,
+      "text": "Sample status 19 about JSON queries.",
+      "lang": "en",
+      "user": {
+        "id": 519,
+        "name": "Sample User",
+        "screen_name": "sample_user",
+        "followers_count": 168
+      },
+      "entities": {
+        "hashtags": [
+          {
+            "text": "JSON"
+          }
+        ]
+      },
+      "retweet_count": 20,
+      "favorite_count": 23
+    },
+    {
+      "created_at": "2026-01-20T10:00:00Z",
+      "id": 1020,
+      "text": "Sample status 20 about SQL queries.",
+      "lang": "en",
+      "user": {
+        "id": 520,
+        "name": "Sample User",
+        "screen_name": "sample_user",
+        "followers_count": 169
+      },
+      "entities": {
+        "hashtags": [
+          {
+            "text": "SQL"
+          }
+        ]
+      },
+      "retweet_count": 21,
+      "favorite_count": 24
+    },
+    {
+      "created_at": "2026-01-21T10:00:00Z",
+      "id": 1021,
+      "text": "Sample status 21 about JSON queries.",
+      "lang": "en",
+      "user": {
+        "id": 521,
+        "name": "Sample User",
+        "screen_name": "sample_user",
+        "followers_count": 170
+      },
+      "entities": {
+        "hashtags": [
+          {
+            "text": "JSON"
+          }
+        ]
+      },
+      "retweet_count": 22,
+      "favorite_count": 25
+    },
+    {
+      "created_at": "2026-01-22T10:00:00Z",
+      "id": 1022,
+      "text": "Sample status 22 about SQL queries.",
+      "lang": "en",
+      "user": {
+        "id": 522,
+        "name": "Sample User",
+        "screen_name": "sample_user",
+        "followers_count": 171
+      },
+      "entities": {
+        "hashtags": [
+          {
+            "text": "SQL"
+          }
+        ]
+      },
+      "retweet_count": 23,
+      "favorite_count": 26
+    },
+    {
+      "created_at": "2026-01-23T10:00:00Z",
+      "id": 1023,
+      "text": "Sample status 23 about JSON queries.",
+      "lang": "en",
+      "user": {
+        "id": 523,
+        "name": "Sample User",
+        "screen_name": "sample_user",
+        "followers_count": 172
+      },
+      "entities": {
+        "hashtags": [
+          {
+            "text": "JSON"
+          }
+        ]
+      },
+      "retweet_count": 24,
+      "favorite_count": 27
+    },
+    {
+      "created_at": "2026-01-24T10:00:00Z",
+      "id": 1024,
+      "text": "Sample status 24 about SQL queries.",
+      "lang": "en",
+      "user": {
+        "id": 524,
+        "name": "Sample User",
+        "screen_name": "sample_user",
+        "followers_count": 173
+      },
+      "entities": {
+        "hashtags": [
+          {
+            "text": "SQL"
+          }
+        ]
+      },
+      "retweet_count": 25,
+      "favorite_count": 28
+    },
+    {
+      "created_at": "2026-01-25T10:00:00Z",
+      "id": 1025,
+      "text": "Sample status 25 about JSON queries.",
+      "lang": "en",
+      "user": {
+        "id": 525,
+        "name": "Sample User",
+        "screen_name": "sample_user",
+        "followers_count": 174
+      },
+      "entities": {
+        "hashtags": [
+          {
+            "text": "JSON"
+          }
+        ]
+      },
+      "retweet_count": 26,
+      "favorite_count": 29
+    }
+  ],
+  "search_metadata": {
+    "count": 25,
+    "result_type": "recent"
+  }
+}

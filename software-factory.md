@@ -88,7 +88,7 @@ This section is the operational contract for the local software factory. `script
 - Use the stable branch name `software-factory/issue-<number>` (for example, `software-factory/issue-42`). Never force-reset or overwrite an existing branch; stop and inspect it instead.
 - Keep Copilot's changes scoped to the issue and relevant tests. Review Copilot's requested tool actions. The wrapper denies Git and GitHub CLI operations to Copilot; it runs tests, commits, pushes, and creates the PR after Copilot exits.
 - Recheck that the label is still authorized and the issue title/body are unchanged after Copilot and before publishing. If the issue changed, do not publish; retain the worktree for inspection.
-- Run `npm test` before publishing. Open a PR for human review and never merge it automatically. If Copilot, tests, or publication fails, retain the worktree for inspection.
+- For every successful attempt, run `npm test` before publishing; the wrapper must commit and push the changes and open a PR for human review. An attempt is not complete until the PR is opened. Never merge it automatically. If Copilot, tests, or publication fails, retain the worktree for inspection.
 - Do not put credentials in the prompt, generated files, or issue comments. The wrapper removes GitHub token environment variables from the Copilot process.
 
 ### Usage record
