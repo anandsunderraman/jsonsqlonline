@@ -3,6 +3,11 @@ Querying JSON Objects online
 http://anandsunderraman.github.io/jsonsqlonline
 This is an online tool to query json objects.
 
+## Table of contents
+
+- [Contribution Guide](#contribution-guide)
+- [Software factory (local CLI)](#software-factory-local-cli)
+
 For more details and screenshots on how to use this tool please read my blog http://jsonsqlonline.blogspot.com/2015/06/querying-json-objects-using-sqlish.html
 
 Queries could look like:

@@ -2,6 +2,21 @@
 
 Treat this as a gradual hardening of the existing app, not a rewrite. The project is a static AngularJS app with core logic in `lib/jsonsql.js`, UI logic concentrated in `lib/controllers.js`, and a browser-only Jasmine 2.2 test runner. There is no application build step; the repository has an npm test runner and a GitHub Actions workflow for pull-request unit tests.
 
+## Table of contents
+
+- [Establish a reliable baseline](#1-establish-a-reliable-baseline)
+- [Make tests runnable automatically](#2-make-tests-runnable-automatically)
+- [Add user-flow tests](#3-add-user-flow-tests)
+- [Separate responsibilities incrementally](#4-separate-responsibilities-incrementally)
+- [Add CI quality gates](#5-add-ci-quality-gates)
+- [Address a security-sensitive behavior](#6-address-a-security-sensitive-behavior)
+- [Recommended order](#recommended-order)
+- [Software Factory Process](#software-factory-process)
+  - [Trigger and issue eligibility](#trigger-and-issue-eligibility)
+  - [Copilot implementation and review](#copilot-implementation-and-review)
+  - [Usage record](#usage-record)
+  - [Local prerequisites](#local-prerequisites)
+
 ## 1. Establish a reliable baseline
 
 - Confirm the app and current browser tests still run; document how to run each locally.
