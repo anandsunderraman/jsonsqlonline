@@ -35,7 +35,7 @@
 					The example is loaded from <code>twitter_status.json</code>.
 				</p>
 				<p class="text-danger" ng-show="sampleLoadError">Unable to load the example JSON file.</p>
-				<json-formatter json='sampleJSON' open="8" ng-model></json-formatter>
+				<json-formatter json='sampleJSON' open="1" ng-model></json-formatter>
 				<h3>
 					Introduction
 				</h3>
@@ -48,7 +48,7 @@
 				<p>
 					By convention the FROM clause states the table to be queried. <br/>
 					Keeping conventions intact the FROM clause helps the user specify which object to query from. <br/>
-					If we wanted to query the user in the sample JSON, we could specify '<code>user</code>' (Case-sensitive) in the FROM clause.
+					The sample contains an array of status objects, so specify '<code>statuses</code>' (Case-sensitive) in the FROM clause.
 					Users can <a goto-tab="querynested" href="">query from nested objects.</a>
 				</p>
 				<h3>
@@ -58,7 +58,7 @@
 					By convention the SELECT clause states the columns of the tables. <br/>
 					If a javascript object is your table, its keys serve as its columns.
 					User must input keys of the javascript object in the select clause.
-					If we wanted to SELECT columns from the sample JSON, we could specify '<code>name</code>' or '<code>screen_name</code>' (Case-sensitive) in the SELECT clause. <br/>
+					If we wanted to SELECT columns from the sample JSON, we could specify '<code>text</code>' or '<code>user.screen_name</code>' (Case-sensitive) in the SELECT clause. <br/>
 					Again keeping conventions intact entering a '<code>*</code>' will select all the keys in the object.
 					Users can <a goto-tab="selectnested" href="">select nested keys.</a>
 				</p>
@@ -75,23 +75,23 @@
 			<div role="tabpanel" class="tab-pane" id="simplequery">
 				<div class="well">
 					<p>
-						The sample JSON contains a status object with a nested user object. <br/>
-						<json-formatter json='sampleJSON' open="8" ng-model></json-formatter>
+						The sample JSON contains an array of status objects with nested user objects. <br/>
+						<json-formatter json='sampleJSON' open="1" ng-model></json-formatter>
 						<br/>
 					</p>
 					<h3>
 						Select all columns
 					</h3>
 					<p>
-						A simple query to select all the keys in the nested objects would be <br/>
-						<code> select * <br/> from user</code>
+						A simple query to select all the keys in each status would be <br/>
+						<code> select * <br/> from statuses</code>
 					</p>
 					<h3>
 						Select specific columns
 					</h3>
 					<p>
-						A query to list the user's name and screen name would be <br/>
-						<code> select name, screen_name <br/> from user</code>
+						A query to list each status text and language would be <br/>
+						<code> select text, lang <br/> from statuses</code>
 					</p>
 				</div>
 				<div>
@@ -102,23 +102,23 @@
 			<div role="tabpanel" class="tab-pane" id="querynested">
 				<div class="well">
 					<p>
-						The sample JSON contains nested user and entities objects. <br/>
-						<json-formatter json='sampleJSON' open="8" ng-model></json-formatter>
+						The sample JSON contains nested user and entities objects inside each status. <br/>
+						<json-formatter json='sampleJSON' open="1" ng-model></json-formatter>
 						<br/>
 					</p>
 					<h3>
 					Query a nested object
 					</h3>
 					<p>
-					Use a JSON path in the FROM clause to query a nested object such as the status author: <br/>
-					<code> select * <br/> from user </code>
+					Use a JSON path in the FROM clause to query a nested object such as the first status's author: <br/>
+					<code> select * <br/> from statuses.0.user </code>
 					</p>
 					<h3>
 						Querying using valid json paths
 					</h3>
 					<p>
-						If the user wanted to query the hashtags in the status the query would be <br/>
-						<code> select * <br/> from entities.hashtags</code>
+						To query the hashtags in the first status, use its nested JSON path: <br/>
+						<code> select * <br/> from statuses.0.entities.hashtags</code>
 					</p>
 				</div>
 				<div>
@@ -128,16 +128,16 @@
 			<div role="tabpanel" class="tab-pane" id="selectnested">
 				<div class="well">
 					<p>
-						The sample JSON contains a nested user object. <br/>
-						<json-formatter json='sampleJSON' open="8" ng-model></json-formatter>
+						The sample JSON contains a nested user object in each status. <br/>
+						<json-formatter json='sampleJSON' open="1" ng-model></json-formatter>
 						<br/>
 					</p>
 					<h3>
 						Selecting nested properties
 					</h3>
 					<p>
-						To query selected properties of the nested user object, use its path in the FROM clause and select its keys:<br/>
-						<code> select screen_name, followers_count <br/> from user</code>
+						To select a nested user property, use its path relative to the status row:<br/>
+						<code> select text, user.screen_name <br/> from statuses</code>
 					</p>
 					<h3>
 						Note
@@ -151,8 +151,8 @@
 			<div role="tabpanel" class="tab-pane" id="whereclause">
 				<div class="well">
 					<p>
-						The sample JSON contains a user object with properties that can be filtered. <br/>
-						<json-formatter json='sampleJSON' open="8" ng-model></json-formatter>
+						The sample JSON contains status objects with nested user properties that can be filtered. <br/>
+						<json-formatter json='sampleJSON' open="1" ng-model></json-formatter>
 						<br/>
 					</p>
 					<h3>
@@ -173,25 +173,25 @@
 						Example 1: Simple Equality Check
 					</h4>
 					<p>
-						To filter the user by screen name:
+						To filter statuses by language:
 					</p>
-					<code>select * <br/> from user <br/> where this.screen_name === 'jsonsql_demo'</code>
+					<code>select text, lang <br/> from statuses <br/> where this.lang === 'en'</code>
 					
 					<h4>
 						Example 2: String Comparison
 					</h4>
 					<p>
-						To find users whose screen names start with 'json':
+						To find statuses whose language code starts with 'e':
 					</p>
-					<code>select name, screen_name <br/> from user <br/> where this.screen_name.startsWith('json')</code>
+					<code>select text, lang <br/> from statuses <br/> where this.lang.startsWith('e')</code>
 					
 					<h4>
 						Example 3: Numeric Comparison
 					</h4>
 					<p>
-						To find users with more than 100 followers:
+						To find statuses posted by users with more than 100 followers:
 					</p>
-					<code>select * <br/> from user <br/> where this.followers_count > 100</code>
+					<code>select text, user.screen_name <br/> from statuses <br/> where this.user.followers_count > 100</code>
 					
 					<h4>
 						Example 4: Complex Conditions
@@ -199,15 +199,15 @@
 					<p>
 						You can use logical operators for complex conditions:
 					</p>
-					<code>select * <br/> from user <br/> where this.screen_name === 'jsonsql_demo' || this.screen_name === 'another_user'</code>
+					<code>select text <br/> from statuses <br/> where this.lang === 'en' || this.lang === 'ja'</code>
 					
 					<h4>
-						Example 5: Filtering a Nested Object
+						Example 5: Filtering by a Nested Property
 					</h4>
 					<p>
-						Use a nested object as the table to filter on its properties:
+						Filter statuses using a property on their nested user object:
 					</p>
-					<code>select screen_name <br/> from user <br/> where this.location === 'San Francisco'</code>
+					<code>select text, user.screen_name <br/> from statuses <br/> where this.user.followers_count > 100</code>
 					
 					<h3>
 						Important Rules
