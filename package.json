@@ -3,7 +3,9 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "test": "node scripts/run-unit-tests.js"
+    "test": "node scripts/run-unit-tests.js",
+    "test:software-factory": "node --test scripts/software-factory.test.cjs",
+    "software-factory": "node scripts/software-factory.js"
   },
   "devDependencies": {
     "playwright": "1.66.1"
