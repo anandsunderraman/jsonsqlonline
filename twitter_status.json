@@ -1,0 +1,25 @@
+{
+  "created_at": "Wed Oct 10 20:19:24 +0000 2018",
+  "id": 1050118621198921728,
+  "text": "Exploring JSON with a little SQL-style querying. #JSON #SQL",
+  "source": "web",
+  "user": {
+    "id": 123456789,
+    "name": "JSON SQL Demo",
+    "screen_name": "jsonsql_demo",
+    "location": "San Francisco",
+    "followers_count": 250
+  },
+  "entities": {
+    "hashtags": [
+      {
+        "text": "JSON"
+      },
+      {
+        "text": "SQL"
+      }
+    ]
+  },
+  "retweet_count": 12,
+  "favorite_count": 34
+}
