@@ -23,6 +23,11 @@
                         placeholder="Enter column names"/>
                 <div class="text-muted small" style="margin-top: 10px;">
                   <strong>Selected Columns:</strong>
+                  <button type="button"
+                          class="btn btn-xs btn-default"
+                          style="margin-left: 8px;"
+                          ng-if="columns.length > 0"
+                          ng-click="clearAllColumns()">Clear all</button>
                   <div style="margin-top: 5px;">
                     <span ng-repeat="col in columns" class="label label-primary label-lg" style="margin-right: 5px; cursor: pointer; display: inline-block; padding: 0.5em 0.75em; font-size: 1.1em;">
                       {{col}} 
@@ -45,7 +50,7 @@
                        autocomplete="off"
                        placeholder="Enter.valid.json.path" 
                        ng-model="table"
-                       typeahead-on-select="getColumnSuggestions()"
+                       typeahead-on-select="onTableSelect($item)"
                        uib-typeahead="t for t in tableSuggestions | filter:$viewValue | limitTo:8"
                        typeahead-editable="true" />
               </div>
