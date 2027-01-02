@@ -50,6 +50,7 @@
                        autocomplete="off"
                        placeholder="Enter.valid.json.path" 
                        ng-model="table"
+                       ng-change="onTableChange()"
                        typeahead-on-select="onTableSelect($item)"
                        uib-typeahead="t for t in tableSuggestions | filter:$viewValue | limitTo:8"
                        typeahead-editable="true" />
@@ -58,10 +59,20 @@
 
             <!-- where form input -->
             <div class="form-group">
-              <label for="table" class="col-md-2 control-label">WHERE &nbsp;<a href="#" data-toggle="tooltip" title="WHERE clause serves to filter results in a table"><span class="glyphicon glyphicon-question-sign"></span></a></label>
+              <label for="whereClause" class="col-md-2 control-label">WHERE &nbsp;<a href="#" data-toggle="tooltip" title="WHERE clause serves to filter results in a table"><span class="glyphicon glyphicon-question-sign"></span></a></label>
               <div class="col-md-10">
                 <textarea class="form-control" id="whereClause" placeholder="Javascript conditions" 
                 ng-model="whereClause" rows="8"></textarea>
+                <details class="where-examples" ng-if="whereExamples.length">
+                  <summary>WHERE examples for <strong ng-bind="table"></strong></summary>
+                  <p ng-if="!whereClause || whereClause === selectedWhereExample">Choose an example, edit it if needed, then click Run Query.</p>
+                  <p ng-if="whereClause && whereClause !== selectedWhereExample">Clear the WHERE field to try an example.</p>
+                  <button type="button" class="btn btn-default btn-sm"
+                          ng-repeat="example in whereExamples"
+                          ng-disabled="whereClause && whereClause !== selectedWhereExample"
+                          ng-click="useWhereExample(example)"
+                          ng-bind="example"></button>
+                </details>
               </div>
             </div>
 
