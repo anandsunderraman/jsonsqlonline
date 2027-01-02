@@ -5,7 +5,8 @@
   "scripts": {
     "test": "node scripts/run-unit-tests.js",
     "test:software-factory": "node --test scripts/software-factory.test.cjs",
-    "software-factory": "node scripts/software-factory.js"
+    "software-factory": "node scripts/software-factory.js",
+    "start": "python3 -m http.server"
   },
   "devDependencies": {
     "playwright": "1.66.1"
